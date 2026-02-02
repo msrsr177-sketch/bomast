@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Celestia Dev Hub</string>
+    <string name="title_activity_main">Celestia Dev Hub</string>
+    <string name="package_name">com.celestia.devhub</string>
+    <string name="custom_url_scheme">com.celestia.devhub</string>
+</resources>
