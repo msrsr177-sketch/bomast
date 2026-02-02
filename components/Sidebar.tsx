@@ -1,0 +1,1 @@
+// Deleted per user request to simplify and remove sidebars/settings
